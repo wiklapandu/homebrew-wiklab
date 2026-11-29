@@ -1,6 +1,6 @@
 cask "wiklab" do
-  version "1.0.2"
-  sha256 "e2f2d4ba18c95cabfed4d32909a151265c0df863a9670cbace6801c826f0640f"
+  version "1.0.3"
+  sha256 "97765e1ed48d465ffb4355af688b57bfa885884435c483d94496028f36c3b28f"
 
   url "https://github.com/wiklapandu/wiklab/releases/download/v#{version}/Wiklab-#{version}.zip"
   name "Wiklab"
